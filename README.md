@@ -1,4 +1,4 @@
-# Northstar EMI Calculator
+# EMI Calculator
 
 A small, responsive React loan calculator built with Vite. Enter a principal, annual interest rate, and tenure to see the estimated monthly EMI, total interest, and total amount payable.
 
